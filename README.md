@@ -1,10 +1,12 @@
-# snaptransfer
+snaptransfer
+============
 
 Einfacher Datentransfer zu Snapmaker 3D Druckern
+
 Simple data transfer to snapmaker printer.
 
 Installation Schritt für Schritt
-================================
+--------------------------------
 
 #. Kopiere die ZIP-Datei auf den Zielcomputer.
 
@@ -17,7 +19,7 @@ Installation Schritt für Schritt
 
 
 Step-by-step installation
-================================
+-------------------------
 
 #. Copy the ZIP file to the target computer.
 
