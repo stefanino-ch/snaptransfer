@@ -1,0 +1,18 @@
+# Development environment
+.idea
+
+# logfile
+*.log
+
+# ini file
+*.ini
+
+# Generated package file
+*.zip
+
+# User help
+# build directory
+doc/build/
+
+# Generated user help files
+src/user_help/

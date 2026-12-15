@@ -1,0 +1,221 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ORGANIZATION
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lepg-py\n"
+"POT-Creation-Date: 2026-12-15 11:43+0100\n"
+"PO-Revision-Date: 2026-12-15 11:44+0100\n"
+"Last-Translator: Stefan Feuz\n"
+"Language-Team: Stefan Feuz\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: pygettext.py 1.5\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: gui/HelpAbout.py:57 gui/MainWindow.py:228
+msgid "About"
+msgstr "Über"
+
+#: gui/HelpAbout.py:72
+#, python-format
+msgid "Current Version: \t%s"
+msgstr "Aktuelle Version:  %s"
+
+#: gui/HelpAbout.py:79
+#, python-format
+msgid "Developers: \t\t%s"
+msgstr "Entwickler: %s"
+
+#: gui/HelpAbout.py:86
+msgid "General Public License GNU GPL 3.0"
+msgstr ""
+
+#: gui/MainWindow.py:163
+msgid "Transfer"
+msgstr "Übertragen"
+
+#: gui/MainWindow.py:166
+msgid "Setup"
+msgstr "Einstellungen"
+
+#: gui/MainWindow.py:178
+#, python-format
+msgid "Data directory: %s"
+msgstr "Datenverzeichnis: %s"
+
+#: gui/MainWindow.py:195
+msgid "Exit"
+msgstr "Beenden"
+
+#: gui/MainWindow.py:196
+msgid "Leave the app"
+msgstr "Programm schliessen"
+
+#: gui/MainWindow.py:200
+msgid "File"
+msgstr "Datei"
+
+#: gui/MainWindow.py:224
+msgid "Online Help"
+msgstr "Online Hilfe"
+
+#: gui/MainWindow.py:225
+msgid "Opens the online help in your browser"
+msgstr "Öffnet die Online Hilfe im Browser"
+
+#: gui/MainWindow.py:229
+msgid "Short info about the program"
+msgstr "Kurze Programminformation"
+
+#: gui/MainWindow.py:233 gui/WindowBtnBar.py:72
+msgid "Help"
+msgstr "Hilfe"
+
+#: gui/MainWindow.py:286
+msgid "No file selected"
+msgstr "Keine Datei ausgewählt"
+
+#: tools/sacp_discover_gui.py:176
+#, python-format
+msgid "-- Discovering on %s:%s"
+msgstr "-- Suche in %s:%s"
+
+#: tools/sacp_discover_gui.py:191
+#, fuzzy, python-format
+#| msgid "-- Discover got %s bytes %s)"
+msgid "-- Discover got %s bytes %s"
+msgstr "-- Gefunden %s bytes %s"
+
+#: tools/sacp_discover_gui.py:201
+#, python-format
+msgid "Error discovering on %s: %s"
+msgstr "Fehler beim Suchen auf %s: %s"
+
+#: tools/sacp_discover_gui.py:303
+msgid "Search Snapmaker 3D printers"
+msgstr "Suche Snapmaker 3D Drucker"
+
+#: tools/sacp_discover_gui.py:314
+msgid "Search"
+msgstr "Suchen"
+
+#: tools/sacp_discover_gui.py:326
+msgid "Ready"
+msgstr "Bereit"
+
+#: tools/sacp_discover_gui.py:350
+msgid "Searching ..."
+msgstr "Suchen ..."
+
+#: tools/sacp_discover_gui.py:362
+#, python-format
+msgid "%s Printer found"
+msgstr "%s Drucker gefunden"
+
+#: tools/sacp_discover_gui.py:364
+msgid "No Printer found"
+msgstr "Kein Drucker gefunden"
+
+#: tools/sacp_discover_gui.py:371
+msgid "yes"
+msgstr "ja"
+
+#: tools/sacp_discover_gui.py:371
+msgid "no"
+msgstr "nein"
+
+#: tools/sacp_upload_gui.py:111
+#, fuzzy
+#| msgid "Block request to short"
+msgid "SACP-packet to short"
+msgstr "Blockanforderung zu kurz"
+
+#: tools/sacp_upload_gui.py:113
+msgid "Data does not look like SACP-package"
+msgstr "Daten sehen nicht wie SACP Pakete aus"
+
+#: tools/sacp_upload_gui.py:116
+msgid "Wrong SACP-package length"
+msgstr "Falsche SACP Paketlänge"
+
+#: tools/sacp_upload_gui.py:118
+msgid "Wrong SACP-version"
+msgstr "Falsche SACP Version"
+
+#: tools/sacp_upload_gui.py:120
+msgid "SACP header checksum wrong"
+msgstr "SACP Header Checksumme falsch"
+
+#: tools/sacp_upload_gui.py:123
+msgid "SACP checksum wrong"
+msgstr "SACP Checksumme falsch"
+
+#: tools/sacp_upload_gui.py:150
+msgid "Printer has closed connection"
+msgstr "Verbindung wurde vom Drucker unterbrochen"
+
+#: tools/sacp_upload_gui.py:225 tools/sacp_upload_gui.py:228
+msgid "Block request to short"
+msgstr "Blockanforderung zu kurz"
+
+#: tools/sacp_upload_gui.py:259
+msgid "Unable to process b0/02 with invalid data"
+msgstr "Verarbeitung von b0/02 mit invaliden Daten nicht möglich"
+
+#: tools/sacp_upload_gui.py:309
+msgid "terminated"
+msgstr "abgebrochen"
+
+#: tools/sacp_upload_gui.py:317
+msgid "Transmission terminated"
+msgstr "Übertragung beendet"
+
+#: tools/sacp_upload_gui.py:331
+msgid "SACP-Upload"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:334
+#, python-format
+msgid ""
+"File: %s\n"
+"Printer: %s"
+msgstr ""
+"Datei: %s\n"
+"Drucker: %s"
+
+#: tools/sacp_upload_gui.py:335
+#, python-format
+msgid "Connecting to %s:%s ..."
+msgstr "Verbinde zu %s:%s ..."
+
+#: tools/sacp_upload_gui.py:341
+msgid "Abort"
+msgstr "Abbrechen"
+
+#: tools/sacp_upload_gui.py:365
+msgid "Transferring ..."
+msgstr "Übertragen ..."
+
+#: tools/sacp_upload_gui.py:375
+msgid "Transfer done"
+msgstr "Übertragung beendet"
+
+#: tools/sacp_upload_gui.py:376 tools/sacp_upload_gui.py:384
+msgid "Close"
+msgstr "Schliessen"
+
+#: tools/sacp_upload_gui.py:383
+#, python-format
+msgid "Error %s"
+msgstr "Fehler %s"
+
+#: tools/sacp_upload_gui.py:390
+msgid "Aborting ..."
+msgstr "Abbrechen ..."

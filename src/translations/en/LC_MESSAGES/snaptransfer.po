@@ -1,0 +1,1802 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ORGANIZATION
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lepg-py\n"
+"POT-Creation-Date: 2026-12-15 11:42+0100\n"
+"PO-Revision-Date: 2026-12-15 11:43+0100\n"
+"Last-Translator: Stefan Feuz\n"
+"Language-Team: Stefan\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: pygettext.py 1.5\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: userHelp\n"
+
+#: gui/HelpAbout.py:57 gui/MainWindow.py:228
+msgid "About"
+msgstr ""
+
+#: gui/HelpAbout.py:72
+#, python-format
+msgid "Current Version: \t%s"
+msgstr ""
+
+#: gui/HelpAbout.py:79
+#, python-format
+msgid "Developers: \t\t%s"
+msgstr ""
+
+#: gui/HelpAbout.py:86
+msgid "General Public License GNU GPL 3.0"
+msgstr ""
+
+#: gui/MainWindow.py:163
+msgid "Transfer"
+msgstr ""
+
+#: gui/MainWindow.py:166
+msgid "Setup"
+msgstr ""
+
+#: gui/MainWindow.py:178
+#, python-format
+msgid "Data directory: %s"
+msgstr ""
+
+#: gui/MainWindow.py:195
+msgid "Exit"
+msgstr ""
+
+#: gui/MainWindow.py:196
+msgid "Leave the app"
+msgstr ""
+
+#: gui/MainWindow.py:200
+msgid "File"
+msgstr ""
+
+#: gui/MainWindow.py:224
+msgid "Online Help"
+msgstr ""
+
+#: gui/MainWindow.py:225
+msgid "Opens the online help in your browser"
+msgstr ""
+
+#: gui/MainWindow.py:229
+msgid "Short info about the program"
+msgstr ""
+
+#: gui/MainWindow.py:233 gui/WindowBtnBar.py:72
+msgid "Help"
+msgstr ""
+
+#: gui/MainWindow.py:286
+msgid "No file selected"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:176
+#, python-format
+msgid "-- Discovering on %s:%s"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:191
+#, python-format
+msgid "-- Discover got %s bytes %s"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:201
+#, python-format
+msgid "Error discovering on %s: %s"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:303
+msgid "Search Snapmaker 3D printers"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:314
+msgid "Search"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:326
+msgid "Ready"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:350
+msgid "Searching ..."
+msgstr ""
+
+#: tools/sacp_discover_gui.py:362
+#, python-format
+msgid "%s Printer found"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:364
+msgid "No Printer found"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:371
+msgid "yes"
+msgstr ""
+
+#: tools/sacp_discover_gui.py:371
+msgid "no"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:111
+msgid "SACP-packet to short"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:113
+msgid "Data does not look like SACP-package"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:116
+msgid "Wrong SACP-package length"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:118
+msgid "Wrong SACP-version"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:120
+msgid "SACP header checksum wrong"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:123
+msgid "SACP checksum wrong"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:150
+msgid "Printer has closed connection"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:225 tools/sacp_upload_gui.py:228
+msgid "Block request to short"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:259
+msgid "Unable to process b0/02 with invalid data"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:309
+msgid "terminated"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:317
+msgid "Transmission terminated"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:331
+msgid "SACP-Upload"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:334
+#, python-format
+msgid ""
+"File: %s\n"
+"Printer: %s"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:335
+#, python-format
+msgid "Connecting to %s:%s ..."
+msgstr ""
+
+#: tools/sacp_upload_gui.py:341
+msgid "Abort"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:365
+msgid "Transferring ..."
+msgstr ""
+
+#: tools/sacp_upload_gui.py:375
+msgid "Transfer done"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:376 tools/sacp_upload_gui.py:384
+msgid "Close"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:383
+#, python-format
+msgid "Error %s"
+msgstr ""
+
+#: tools/sacp_upload_gui.py:390
+msgid "Aborting ..."
+msgstr ""
+
+#~ msgid "Pilot Name"
+#~ msgstr "Family Name"
+
+#~ msgid "Pilot First Name"
+#~ msgstr "First Name"
+
+#~ msgid "Open Proc file"
+#~ msgstr "Opens a datafile from local storage"
+
+#~ msgid "X-Coordinate"
+#~ msgstr "Hor position [% chord]"
+
+#~ msgid "Y-Coordinate"
+#~ msgstr "Vert position [% chord]"
+
+#~ msgid "Intake Start"
+#~ msgstr "Intake start"
+
+#~ msgid "Intake End"
+#~ msgstr "Intake end"
+
+#~ msgid "Open-close"
+#~ msgstr "Open close"
+
+#~ msgid "Displac"
+#~ msgstr "vert Displacement"
+
+#~ msgid "Pos F"
+#~ msgstr "Brake lines"
+
+#~ msgid "num Branches"
+#~ msgstr "Num branches"
+
+#~ msgid "Pos r A"
+#~ msgstr "Pos r A [% chord]"
+
+#~ msgid "Pos r B"
+#~ msgstr "Pos r B [% chord]"
+
+#~ msgid "Pos r C"
+#~ msgstr "Pos r C [% chord]"
+
+#~ msgid "Pos r D"
+#~ msgstr "Pos r D [% chord]"
+
+#~ msgid "Pos r E"
+#~ msgstr "Pos r E [% chord]"
+
+#~ msgid "Pos r F"
+#~ msgstr "Pos r F [% chord]"
+
+#~ msgid "Dist TE"
+#~ msgstr "Dist TE [% chord]"
+
+#~ msgid "Karabiners [cm]"
+#~ msgstr "Carabiners [cm]"
+
+#~ msgid "First Rib"
+#~ msgstr "First rib"
+
+#~ msgid "Last Rib"
+#~ msgstr "Last rib"
+
+#~ msgid "Row 2 A"
+#~ msgstr "Param A"
+
+#~ msgid "Row 2 B"
+#~ msgstr "Param B"
+
+#~ msgid "Row 2 C"
+#~ msgstr "Param C"
+
+#~ msgid "Row 2 D"
+#~ msgstr "Param D"
+
+#~ msgid "Row 2 E"
+#~ msgstr "Param E"
+
+#~ msgid "Row 3 A"
+#~ msgstr "Param F"
+
+#~ msgid "Row 3 B"
+#~ msgstr "Param G"
+
+#~ msgid "Row 3 C"
+#~ msgstr "Param H"
+
+#~ msgid "Row 3 D"
+#~ msgstr "Param I"
+
+#~ msgid "Row 4 A"
+#~ msgstr "S1"
+
+#~ msgid "Row 4 B"
+#~ msgstr "S2"
+
+#~ msgid "Row 4 C"
+#~ msgstr "S3"
+
+#~ msgid "Row 4 D"
+#~ msgstr "S4"
+
+#~ msgid "Initial Rib"
+#~ msgstr "Initial rib"
+
+#~ msgid "Final Rib"
+#~ msgstr "Final rib"
+
+#~ msgid "Light Typ"
+#~ msgstr "Light type"
+
+#~ msgid "Dist LE"
+#~ msgstr "Hor dist"
+
+#~ msgid "Dist chord"
+#~ msgstr "Vert dist"
+
+#, fuzzy
+#~| msgid "Light Typ"
+#~ msgid "Line Type"
+#~ msgstr "Light type"
+
+#~ msgid "X1"
+#~ msgstr "X1 [% chord]"
+
+#~ msgid "U1"
+#~ msgstr "U1 [% chord]"
+
+#~ msgid "U2"
+#~ msgstr "U2 [% chord]"
+
+#~ msgid "X2"
+#~ msgstr "X2 [% chord]"
+
+#~ msgid "V1"
+#~ msgstr "V1 [% chord]"
+
+#~ msgid "V2"
+#~ msgstr "V2 [% chord]"
+
+#~ msgid "panel_x"
+#~ msgstr "Panel x"
+
+#~ msgid "panel_x_min"
+#~ msgstr "Panel x min"
+
+#~ msgid "panel_y"
+#~ msgstr "Panel y"
+
+#~ msgid "rib_x"
+#~ msgstr "Rib x"
+
+#~ msgid "rib_y"
+#~ msgstr "Rib y"
+
+#~ msgid "rib_1y"
+#~ msgstr "Rib 1 y"
+
+#~ msgid "Ini P"
+#~ msgstr "Ini P [% chord]"
+
+#~ msgid "Cut P"
+#~ msgstr "Cut P [% chord]"
+
+#~ msgid "Depth"
+#~ msgstr "Depth [Coef]"
+
+#~ msgid "OrderNumDesc"
+#~ msgstr ""
+#~ "Number which will be used to order the lines\n"
+#~ "during edit or file saving"
+
+#~ msgid "AddRibPts-XCoordDesc"
+#~ msgstr "Hor distance from LE in [% chord]"
+
+#~ msgid "AddRibPts-YCoordDesc"
+#~ msgstr "Ver distance from LE in [% chord]"
+
+#~ msgid "AirfThick-RibNumDesc"
+#~ msgstr ""
+#~ "Rib num for which the coefficient\n"
+#~ "is defined"
+
+#~ msgid "AirfThick-CoeffDesc"
+#~ msgstr ""
+#~ "Coefficient describing the thickness modification\n"
+#~ "0.0 = thickness equals 0 (typical for wingtip)\n"
+#~ "1.0 = thickness equally to definition in profile file"
+
+#~ msgid "Proc-RibNumDesc"
+#~ msgstr "Rib number"
+
+#~ msgid "Proc-AirfoilNameDesc"
+#~ msgstr ""
+#~ "Name of the file in which defines the profile of the rib.\n"
+#~ "This file must be saved prior the processing in the same\n"
+#~ "folder where the processor is saved"
+
+#~ msgid "Proc-IntakeStartDesc"
+#~ msgstr "Start of the air inlet in [% chord]"
+
+#~ msgid "Proc-IntakeEnDesc"
+#~ msgstr "End of the air inlet in [% chord]"
+
+#~ msgid "Proc-OpenCloseDesc"
+#~ msgstr ""
+#~ "Defines the form of the cell left of the rib\n"
+#~ "\"0\" indicates closed-cell \n"
+#~ "\"1\" open cell)"
+
+#~ msgid "Proc-DisplacDesc"
+#~ msgstr ""
+#~ "Vertical displacement of the rib in [cm]\n"
+#~ "Usually the value is 0"
+
+#~ msgid "Proc-RelWeightDesc"
+#~ msgstr ""
+#~ "Relative weight of the chord, in relation to the load \n"
+#~ "Value is usually 1"
+
+#~ msgid "Proc-rrwDesc"
+#~ msgstr ""
+#~ "Single Skin wings:\n"
+#~ "\"0\" Triangles will not be rotated\n"
+#~ "\"1\" Triangles will be rotated corresponding to profile\n"
+#~ "Double Skin Wings:\n"
+#~ "Value > 1 => Lenght of mini ribs in [% chord]"
+
+#~ msgid "AnchPoints-RibNumDesc"
+#~ msgstr "Rib number"
+
+#~ msgid "AnchPoints-NumAnchorsDesc"
+#~ msgstr ""
+#~ "Number of anchors (A...E) defined on the line\n"
+#~ "Must not include brake lines"
+
+#~ msgid "AnchPoints-PosADesc"
+#~ msgstr ""
+#~ "Position in [% chord]\n"
+#~ "Insert 0 if not used"
+
+#~ msgid "AnchPoints-PosBDesc"
+#~ msgstr ""
+#~ "Position in [% chord]\n"
+#~ "Insert 0 if not used"
+
+#~ msgid "AnchPoints-PosCDesc"
+#~ msgstr ""
+#~ "Position in [% chord]\n"
+#~ "Insert 0 if not used"
+
+#~ msgid "AnchPoints-PosDDesc"
+#~ msgstr ""
+#~ "Position in [% chord]\n"
+#~ "Insert 0 if not used"
+
+#~ msgid "AnchPoints-PosEDesc"
+#~ msgstr ""
+#~ "Position in [% chord]\n"
+#~ "Insert 0 if not used"
+
+#~ msgid "AnchPoints-PosFDesc"
+#~ msgstr ""
+#~ "Position in [% chord]\n"
+#~ "Insert 0 if not used"
+
+#~ msgid "Proc-BrandNameDesc"
+#~ msgstr "Brand Name or the Name of the designer"
+
+#~ msgid "Proc-WingNameDesc"
+#~ msgstr "The name of the wing"
+
+#~ msgid "Proc-DrawScaleDesc"
+#~ msgstr "The drawing scale used during plan generation"
+
+#~ msgid "Proc-WingScaleDesc"
+#~ msgstr "Can be used to scale the whole desing at once"
+
+#~ msgid "Proc-NumCellsDesc"
+#~ msgstr "Number of cells in the design"
+
+#~ msgid "Proc-NumRibsDesc"
+#~ msgstr "Number of ribs in the design"
+
+#~ msgid "Proc-AlphaModeDesc"
+#~ msgstr ""
+#~ "0: manual Definition\n"
+#~ "1: proportional to chord\n"
+#~ "2: automatic center->tip"
+
+#~ msgid "Proc-AlphaMaxCentDesc"
+#~ msgstr ""
+#~ "Washing angle in the\n"
+#~ "center airfoil"
+
+#~ msgid "Proc-AlphaMaxTipDesc"
+#~ msgstr "Washing angle of the tip"
+
+#~ msgid "Proc-ParaTypeDesc"
+#~ msgstr ""
+#~ "ds: double skin\n"
+#~ "ss: single skin\n"
+#~ "pc: parachute"
+
+#~ msgid "Proc-ParaParamDesc"
+#~ msgstr ""
+#~ "0: triangles in TE will be rotated \n"
+#~ "1: triangles in TE will not be rotated"
+
+#~ msgid "Brakes-LineLengthDesc"
+#~ msgstr ""
+#~ "Length of the main brake\n"
+#~ "line in [cm]"
+
+#~ msgid "Brakes-NumBranchesDesc"
+#~ msgstr ""
+#~ "Number of branches defined on \n"
+#~ "this line"
+
+#~ msgid "Brakes-BranchLvlOneDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-OrderLvlOneDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-LevelOfRamTwoDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-OrderLvlTwoDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-LevelOfRamThreeDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-OrderLvlThreeDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-BranchLvlFourDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-OrderLvlFourDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Brakes-AnchorLineDesc"
+#~ msgstr ""
+#~ "Number of the anchor\n"
+#~ "A= 1\n"
+#~ "B= 2\n"
+#~ "..."
+
+#~ msgid "Brakes-AnchorRibNumDesc"
+#~ msgstr "Number of the rib to connect to"
+
+#~ msgid "Brakes-TypeDesc"
+#~ msgstr ""
+#~ "Line type number defined in\n"
+#~ "\"Lines characteristics\""
+
+#~ msgid "Brakes-s1Desc"
+#~ msgstr ""
+#~ "Lengths along vault from \n"
+#~ "wing center in [% valult]"
+
+#~ msgid "Brakes-s2Desc"
+#~ msgstr ""
+#~ "Lengths along vault from \n"
+#~ "wing center in [% valult]"
+
+#~ msgid "Brakes-s3Desc"
+#~ msgstr ""
+#~ "Lengths along vault from \n"
+#~ "wing center in [% valult]"
+
+#~ msgid "Brakes-s4Desc"
+#~ msgstr ""
+#~ "Lengths along vault from \n"
+#~ "wing center in [% valult]"
+
+#~ msgid "Brakes-s5Desc"
+#~ msgstr ""
+#~ "Lengths along vault from \n"
+#~ "wing center in [% valult]"
+
+#~ msgid "Brakes-d1Desc"
+#~ msgstr ""
+#~ "Lengths increment to \n"
+#~ "brake line in [cm]"
+
+#~ msgid "Brakes-d2Desc"
+#~ msgstr ""
+#~ "Lengths increment to \n"
+#~ "brake line in [cm]"
+
+#~ msgid "Brakes-d3Desc"
+#~ msgstr ""
+#~ "Lengths increment to \n"
+#~ "brake line in [cm]"
+
+#~ msgid "Brakes-d4Desc"
+#~ msgstr ""
+#~ "Lengths increment to \n"
+#~ "brake line in [cm]"
+
+#~ msgid "Brakes-d5Desc"
+#~ msgstr ""
+#~ "Lengths increment to \n"
+#~ "brake line in [cm]"
+
+#~ msgid "CalageVar-NumRisersDesc"
+#~ msgstr "Number of risers to calculate"
+
+#~ msgid "CalageVar-PosADesc"
+#~ msgstr ""
+#~ "Dist from LE to riser A [% chord]\n"
+#~ "It is not necessary to match anchor position"
+
+#~ msgid "CalageVar-PosBDesc"
+#~ msgstr ""
+#~ "Dist from LE to riser B [% chord]\n"
+#~ "It is not necessary to match anchor position"
+
+#~ msgid "CalageVar-PosCDesc"
+#~ msgstr ""
+#~ "Dist from LE to riser C [% chord]\n"
+#~ "It is not necessary to match anchor position"
+
+#~ msgid "CalageVar-PosDDesc"
+#~ msgstr ""
+#~ "Dist from LE to riser D [% chord]\n"
+#~ "It is not necessary to match anchor position"
+
+#~ msgid "CalageVar-PosEDesc"
+#~ msgstr ""
+#~ "Dist from LE to riser E [% chord]\n"
+#~ "It is not necessary to match anchor position"
+
+#~ msgid "CalageVar-PosFDesc"
+#~ msgstr ""
+#~ "Dist from LE to riser F [% chord]\n"
+#~ "It is not necessary to match anchor position"
+
+#~ msgid "CalageVar-MaxNegAngDesc"
+#~ msgstr ""
+#~ "Max negative angle to calculate for \n"
+#~ "speed system study"
+
+#~ msgid "CalageVar-NumNegStepsDesc"
+#~ msgstr ""
+#~ "Number of steps to calculate for speed\n"
+#~ "system study"
+
+#~ msgid "CalageVar-MaxPosAngDesc"
+#~ msgstr ""
+#~ "Max positive angle to calculate for \n"
+#~ "trim system study"
+
+#~ msgid "CalageVar-NumPosStepsDesc"
+#~ msgstr ""
+#~ "Number of steps to calculate for trim\n"
+#~ "system study"
+
+#~ msgid "DetRisersL-LengthADesc"
+#~ msgstr ""
+#~ "Riser A length [cm]\n"
+#~ "Leave field empty if not used."
+
+#~ msgid "DetRisersL-LengthBDesc"
+#~ msgstr ""
+#~ "Riser B length [cm]\n"
+#~ "Leave field empty if not used."
+
+#~ msgid "DetRisersL-LengthCDesc"
+#~ msgstr ""
+#~ "Riser C length [cm]\n"
+#~ "Leave field empty if not used."
+
+#~ msgid "DetRisersL-LengthDDesc"
+#~ msgstr ""
+#~ "Riser D length [cm]\n"
+#~ "Leave field empty if not used."
+
+#~ msgid "DetRisersL-LengthEDesc"
+#~ msgstr ""
+#~ "Riser E length [cm]\n"
+#~ "Leave field empty if not used."
+
+#~ msgid "DxfLayNames-LayerDesc"
+#~ msgstr ""
+#~ "Original layer names as used inside lep\n"
+#~ "A complete list is given on the help page"
+
+#~ msgid "DxfLayNames-DescriptionDesc"
+#~ msgstr ""
+#~ "The name of the layer which can bee freely chosen\n"
+#~ "and later on indicated in the DXF file"
+
+#~ msgid "ElLinesCorr-LoadDesc"
+#~ msgstr "Total in flight load of the wing in [kg]"
+
+#~ msgid "ElLinesCorr-TwoLineDistDesc"
+#~ msgstr ""
+#~ "Load distribution across the 2 anchors\n"
+#~ "in a 2 line configuration"
+
+#~ msgid "ElLinesCorr-ThreeLineDistDesc"
+#~ msgstr ""
+#~ "Load distribution across the 3 anchors\n"
+#~ "in a 3 line configuration"
+
+#~ msgid "ElLinesCorr-FourLineDistDesc"
+#~ msgstr ""
+#~ "Load distribution across the 4 anchors\n"
+#~ "in a 4 line configuration"
+
+#~ msgid "ElLinesCorr-FiveLineDistDesc"
+#~ msgstr ""
+#~ "Load distribution across the 5 anchors\n"
+#~ "in a 5 line configuration"
+
+#~ msgid "ElLinesCorr-NumOfLinesDesc"
+#~ msgstr ""
+#~ "Number of lines per rib\n"
+#~ "Values 1...5, one value per line"
+
+#~ msgid "ElLinesCorr-LowColDesc"
+#~ msgstr ""
+#~ "Deformation coefficient for lower \n"
+#~ "line level with 10 kg load"
+
+#~ msgid "ElLinesCorr-MidColDesc"
+#~ msgstr ""
+#~ "Deformation coefficient for middle \n"
+#~ "line level with 10 kg load"
+
+#~ msgid "ElLinesCorr-HigColDesc"
+#~ msgstr ""
+#~ "Deformation coefficient for high \n"
+#~ "line level with 10 kg load"
+
+#~ msgid "ExtradCols-FirstRibDesc"
+#~ msgstr ""
+#~ "Number of the rib currently \n"
+#~ "for which the configuration applies"
+
+#~ msgid "ExtradCols-DistTeDesc"
+#~ msgstr ""
+#~ "Distance from TE \n"
+#~ "in [% chord]"
+
+#~ msgid "Proc-xribDesc"
+#~ msgstr ""
+#~ "Distance on x-axis\n"
+#~ "of the flat wing"
+
+#~ msgid "Proc-yLEDesc"
+#~ msgstr ""
+#~ "Position on y-axis of the\n"
+#~ "leading edge (depth)"
+
+#~ msgid "Proc-yTEDesc"
+#~ msgstr ""
+#~ "Position on y-axis of the\n"
+#~ "trailing edge (depth)"
+
+#~ msgid "Proc-xpDesc"
+#~ msgstr ""
+#~ "Distance on x-axis\n"
+#~ "of the wing in its final form"
+
+#~ msgid "Proc-zDesc"
+#~ msgstr ""
+#~ "Position on z-axis \n"
+#~ "(height)"
+
+#~ msgid "Proc-betaDesc"
+#~ msgstr "Lateral angle of the rib"
+
+#~ msgid "Proc-RPDesc"
+#~ msgstr ""
+#~ "Rotation point of the ribs\n"
+#~ "for the washin"
+
+#~ msgid "Proc-WashinDesc"
+#~ msgstr "Washing angle of the rib"
+
+#~ msgid "Proc-RotZDesc"
+#~ msgstr ""
+#~ "Rotation in deg of the rib\n"
+#~ "in z-axis"
+
+#~ msgid "Proc-PosZDesc"
+#~ msgstr ""
+#~ "% chord defining the position\n"
+#~ "of the rotation point"
+
+#~ msgid "GlobalAoA-FinesseDesc"
+#~ msgstr "Finesse goal"
+
+#~ msgid "GlobalAoA-PlumbPointDesc"
+#~ msgstr ""
+#~ "Point on central chord located just at the same\n"
+#~ "vertical as the pilot. "
+
+#~ msgid "GlobalAoA-CalageDesc"
+#~ msgstr ""
+#~ "Distance from the leading edge point \n"
+#~ "to the perpendicular to the central \n"
+#~ "chord from the pilot position"
+
+#~ msgid "GlobalAoA-RisersDesc"
+#~ msgstr "Riser basic length"
+
+#~ msgid "GlobalAoA-LinesDesc"
+#~ msgstr ""
+#~ "Basic length of lines \n"
+#~ "(carabiners to sail)"
+
+#~ msgid "GlobalAoA-KarabinersDesc"
+#~ msgstr "Separation between main carabiners"
+
+#~ msgid "GlueVent-AirfoilNumDesc"
+#~ msgstr "Number of the airfoil (cell) to configure"
+
+#~ msgid "GlueVent-VentParamDesc"
+#~ msgstr ""
+#~ "Defines the shape of the vent.\n"
+#~ "A detailed description you will find in the\n"
+#~ "Online Help: Help-> Online Help"
+
+#~ msgid "GlueVent-ParamADesc"
+#~ msgstr ""
+#~ "Additional Parameter depending\n"
+#~ "of the vent shape. \n"
+#~ "A detailed description you will find in the\n"
+#~ "Online Help: Help-> Online Help"
+
+#~ msgid "GlueVent-ParamBDesc"
+#~ msgstr ""
+#~ "Additional Parameter depending\n"
+#~ "of the vent shape. \n"
+#~ "A detailed description you will find in the\n"
+#~ "Online Help: Help-> Online Help"
+
+#~ msgid "GlueVent-ParamCDesc"
+#~ msgstr ""
+#~ "Additional Parameter depending\n"
+#~ "of the vent shape. \n"
+#~ "A detailed description you will find in the\n"
+#~ "Online Help: Help-> Online Help"
+
+#~ msgid "HV VH Ribs"
+#~ msgstr "Diagonal ribs"
+
+#~ msgid "HvVhRibs-xSpacingDesc"
+#~ msgstr ""
+#~ "Horizontal distance in [cm] between\n"
+#~ "the ribs on the final drawing"
+
+#~ msgid "HvVhRibs-ySpacingDesc"
+#~ msgstr ""
+#~ "Vertical distance in [cm] between\n"
+#~ "the ribs on the final drawing"
+
+#~ msgid "HvVhRibs-TypeDesc"
+#~ msgstr ""
+#~ "Number of the rib type defined \n"
+#~ "on this line"
+
+#~ msgid "HvVhRibs-IniRibDesc"
+#~ msgstr ""
+#~ "Number of the initial rib for\n"
+#~ "which this line applies"
+
+#~ msgid "HvVhRibs-ParamADesc"
+#~ msgstr ""
+#~ "Parameter A of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamBDesc"
+#~ msgstr ""
+#~ "Parameter B of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamCDesc"
+#~ msgstr ""
+#~ "Parameter C of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamDDesc"
+#~ msgstr ""
+#~ "Parameter D of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamEDesc"
+#~ msgstr ""
+#~ "Parameter E of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamFDesc"
+#~ msgstr ""
+#~ "Parameter F of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamGDesc"
+#~ msgstr ""
+#~ "Parameter G of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamHDesc"
+#~ msgstr ""
+#~ "Parameter H of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "HvVhRibs-ParamIDesc"
+#~ msgstr ""
+#~ "Parameter I of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "IntradCols-FirstRibDesc"
+#~ msgstr ""
+#~ "Number of the rib currently \n"
+#~ "for which the configuration applies"
+
+#~ msgid "IntradCols-DistTeDesc"
+#~ msgstr ""
+#~ "Distance from TE \n"
+#~ "in [% chord]"
+
+#~ msgid "JoncsDef-FirstRibDesc"
+#~ msgstr ""
+#~ "Number of the initial rib for\n"
+#~ "which this line applies"
+
+#~ msgid "JoncsDef-LastRibDesc"
+#~ msgstr ""
+#~ "Number of the last rib for\n"
+#~ "which this line applies"
+
+#~ msgid "JoncsDef-pBADesc"
+#~ msgstr ""
+#~ "Parameter A of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pBBDesc"
+#~ msgstr ""
+#~ "Parameter B of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pBCDesc"
+#~ msgstr ""
+#~ "Parameter C of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pBDDesc"
+#~ msgstr ""
+#~ "Parameter D of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pBEDesc"
+#~ msgstr ""
+#~ "Parameter E of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pCADesc"
+#~ msgstr ""
+#~ "Parameter F of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pCBDesc"
+#~ msgstr ""
+#~ "Parameter G of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pCCDesc"
+#~ msgstr ""
+#~ "Parameter H of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pCDDesc"
+#~ msgstr ""
+#~ "Parameter I of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pDADesc"
+#~ msgstr ""
+#~ "Parameter S1 of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pDBDesc"
+#~ msgstr ""
+#~ "Parameter S2 of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pDCDesc"
+#~ msgstr ""
+#~ "Parameter S3 of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "JoncsDef-pDDDesc"
+#~ msgstr ""
+#~ "Parameter S4 of this configuration\n"
+#~ "Please check the online help for the detailed explanation"
+
+#~ msgid "Lines-LinesControlParamDesc"
+#~ msgstr ""
+#~ "Lower branches lined\n"
+#~ "0 = only by geometric mean of the anchor points\n"
+#~ "1 = by weighting type 1\n"
+#~ "2 = by weighting type 2\n"
+#~ "3 = by weighting type 3 (span and chord optimization)"
+
+#~ msgid "Number of Line plans"
+#~ msgstr "Number of line plans"
+
+#~ msgid "Lines-NumBranchesDesc"
+#~ msgstr ""
+#~ "Number of branches defined on \n"
+#~ "this line"
+
+#~ msgid "Lines-BranchLvlOneDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-OrderLvlOneDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-LevelOfRamTwoDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-OrderLvlTwoDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-LevelOfRamThreeDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-OrderLvlThreeDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-BranchLvlFourDesc"
+#~ msgstr ""
+#~ "Number of the branch level\n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-OrderLvlFourDesc"
+#~ msgstr ""
+#~ "Number of the end node \n"
+#~ "for this part of the path"
+
+#~ msgid "Lines-AnchorLineDesc"
+#~ msgstr ""
+#~ "Number of the anchor\n"
+#~ "A= 1\n"
+#~ "B= 2\n"
+#~ "..."
+
+#~ msgid "Lines-AnchorRibNumDesc"
+#~ msgstr "Number of the rib to connect to"
+
+#~ msgid "Lines-TypeDesc"
+#~ msgstr ""
+#~ "Line type number defined in\n"
+#~ "\"Lines characteristics\""
+
+#~ msgid "LinesCharacteristics-LineType"
+#~ msgstr ""
+#~ "Line type. Number is used for \n"
+#~ "type assignment for SUSPENSION \n"
+#~ "and BREAK lines."
+
+#~ msgid "LinesCharacteristics-LineForm"
+#~ msgstr ""
+#~ "r=rectangular \n"
+#~ "c=circular"
+
+#~ msgid "LinesCharacteristics-LineDiameter"
+#~ msgstr "Line diameter [mm]"
+
+#~ msgid "LinesCharacteristics-BDim"
+#~ msgstr ""
+#~ "For form = c empty\n"
+#~ "For form = r -> b dimension [mm]"
+
+#~ msgid "LinesCharacteristics-LineLabel"
+#~ msgstr ""
+#~ "Use names without spaces\n"
+#~ "up to 15 characters."
+
+#~ msgid "LinesCharacteristics-MinBreakStr"
+#~ msgstr "Minimum breaking strength [daN]"
+
+#~ msgid "LinesCharacteristics-MatType"
+#~ msgstr ""
+#~ "Use names without spaces\n"
+#~ "up to 15 characters."
+
+#~ msgid "LinesCharacteristics-WeightPerM"
+#~ msgstr "Weight per line meter [g]"
+
+#~ msgid "LinesCharacteristics-LoopType"
+#~ msgstr ""
+#~ "s=sewed\n"
+#~ "p=spliced loop"
+
+#~ msgid "LinesCharacteristics-LoopLength"
+#~ msgstr "Total loop length [cm]"
+
+#~ msgid "LinesCharacteristics-LineCadColor"
+#~ msgstr ""
+#~ "Line CAD Color. \n"
+#~ "Code 1341 must be set in \n"
+#~ "section 37 (Special Parameters)."
+
+#~ msgid "open_preProc_file_desc"
+#~ msgstr "Opens a datafile from local storage"
+
+#~ msgid "save_preProc_file_desc"
+#~ msgstr "Saves db to local file"
+
+#~ msgid "save_preProc_file_as_desc"
+#~ msgstr "Saves db under a new name"
+
+#~ msgid "edit_preProc_data_description"
+#~ msgstr "Opens the window to edit name, LE, TE and vault settings"
+
+#~ msgid "edit_preProc_cellsDistr_description"
+#~ msgstr "Opens the edit window for the cell distribution configuration"
+
+#~ msgid "run_preProc_des"
+#~ msgstr "Prepares the input file for the pre-processor and runs it"
+
+#~ msgid "import-pre-proc_file_desc"
+#~ msgstr "Import the datafile created by the pre-processor to be further detailed"
+
+#~ msgid "open_Proc_file_desc"
+#~ msgstr "Opens a datafile from local storage"
+
+#~ msgid "save_proc_file_desc"
+#~ msgstr "Saves db to local file"
+
+#~ msgid "save_proc_file_as_desc"
+#~ msgstr "Saves the db under a new name"
+
+#~ msgid "HV and VH ribs"
+#~ msgstr "Diagonal ribs"
+
+#~ msgid "run_Processor_des"
+#~ msgstr "Prepares the input file for the processor and runs it"
+
+#~ msgid "show_WingOutline_des"
+#~ msgstr "Opens the wing outline window"
+
+#~ msgid "show_2d_Dxf_des"
+#~ msgstr "Opens the 2D Viewer used to display the DXF drawings created by lep"
+
+#~ msgid "show_3d_Dxf_des"
+#~ msgstr "Opens the 3D Viewer used to display the Paraglider modell created by lep"
+
+#~ msgid "Marks-MarksSpacingDesc"
+#~ msgstr ""
+#~ "Distance [cm] along the seew between\n"
+#~ "the diffenent markings"
+
+#~ msgid "Marks-PointRadiusDesc"
+#~ msgstr "Radius of the point in [cm]"
+
+#~ msgid "Marks-PointsDisplacementDesc"
+#~ msgstr ""
+#~ "Distance of the point sideways of the \n"
+#~ "seew [cm]"
+
+#~ msgid "MarksTypes-TypeDesc"
+#~ msgstr ""
+#~ "Name of the setting\n"
+#~ "The valid names you find in\n"
+#~ "the online help"
+
+#~ msgid "MarksTypes-FormOneDesc"
+#~ msgstr ""
+#~ "Form 1\n"
+#~ "Please check the online help for a detailed explanation"
+
+#~ msgid "MarksTypes-FormOnePOneDesc"
+#~ msgstr ""
+#~ "First param for Form 1\n"
+#~ "Please check the online help for a detailed explanation"
+
+#~ msgid "MarksTypes-FormOnePTwoDesc"
+#~ msgstr ""
+#~ "Second param for Form 1\n"
+#~ "Please check the online help for a detailed explanation"
+
+#~ msgid "MarksTypes-FormTwoDesc"
+#~ msgstr ""
+#~ "Form 2\n"
+#~ "Please check the online help for a detailed explanation"
+
+#~ msgid "MarksTypes-FormTwoPOneDesc"
+#~ msgstr ""
+#~ "First param for Form 2\n"
+#~ "Please check the online help for a detailed explanation"
+
+#~ msgid "MarksTypes-FormTwoPTwoDesc"
+#~ msgstr ""
+#~ "Second param for Form 2\n"
+#~ "Please check the online help for a detailed explanation"
+
+#~ msgid "NewSkinTens-InitialRibDesc"
+#~ msgstr "Number of the first rib in the group"
+
+#~ msgid "NewSkinTens-FinalRibDesc"
+#~ msgstr "Number of the last rib in the group"
+
+#~ msgid "SkinTension-OrderNumDesc"
+#~ msgstr ""
+#~ "Number which will be used to order the lines\n"
+#~ "during edit or file saving"
+
+#~ msgid "SkinTension-TopDistLEDesc"
+#~ msgstr "Distance from Leading Edge in [% chord]"
+
+#~ msgid "SkinTension-TopOverWideDesc"
+#~ msgstr "Over widening in [% chord]"
+
+#~ msgid "SkinTension-BottDistTEDesc"
+#~ msgstr "Distance from Trailing Edge in [% chord]"
+
+#~ msgid "SkinTension-BottOverWideDesc"
+#~ msgstr "Over widening in [% chord]"
+
+#~ msgid "NoseMylars-FirstRibDesc"
+#~ msgstr ""
+#~ "Number of the initial rib for\n"
+#~ "which this line applies"
+
+#~ msgid "NoseMylars-LastRibDesc"
+#~ msgstr ""
+#~ "Number of the last rib for\n"
+#~ "which this line applies"
+
+#~ msgid "NoseMylars-x1Desc"
+#~ msgstr "Please check the online help for a detailed explanation"
+
+#~ msgid "NoseMylars-u1Desc"
+#~ msgstr "Please check the online help for a detailed explanation"
+
+#~ msgid "NoseMylars-u2Desc"
+#~ msgstr "Please check the online help for a detailed explanation"
+
+#~ msgid "NoseMylars-x2Desc"
+#~ msgstr "Please check the online help for a detailed explanation"
+
+#~ msgid "NoseMylars-v1Desc"
+#~ msgstr "Please check the online help for a detailed explanation"
+
+#~ msgid "NoseMylars-v2Desc"
+#~ msgstr "Please check the online help for a detailed explanation"
+
+#~ msgid "PartsSep-Panel_x_Desc"
+#~ msgstr ""
+#~ "Factor for x-direction\n"
+#~ "panels separation"
+
+#~ msgid "PartsSep-Panel_x_min_Desc"
+#~ msgstr ""
+#~ "Factor for x-direction panels\n"
+#~ "minimum separation"
+
+#~ msgid "PartsSep-Panel_y_Desc"
+#~ msgstr ""
+#~ "Factor for y-direction\n"
+#~ "panels separation"
+
+#~ msgid "PartsSep-Rib_x_Desc"
+#~ msgstr ""
+#~ "Factor for x-direction\n"
+#~ "ribs separation"
+
+#~ msgid "PartsSep-Rib_y_Desc"
+#~ msgstr ""
+#~ "Factor for y-direction\n"
+#~ "ribs separation"
+
+#~ msgid "PartsSep-Rib_1y_Desc"
+#~ msgstr ""
+#~ "Factor to adjust separation in y-direction\n"
+#~ "of the horizontals straps type 1 or 11"
+
+#~ msgid "PreProc-CellNumDesc"
+#~ msgstr "Number of the cell"
+
+#~ msgid "PreProc-DistrCoefDesc"
+#~ msgstr ""
+#~ "Coefficient which will reduce the cell width\n"
+#~ "towards the wing tip"
+
+#~ msgid "PreProc-WidthDesc"
+#~ msgstr "Width of the cell in cm"
+
+#~ msgid "PreProc-NumCellsDesc"
+#~ msgstr "Number of cells"
+
+#~ msgid "PreProc-WingNameDesc"
+#~ msgstr "The name of the wing"
+
+#~ msgid "PreProc-LE-Type-Desc"
+#~ msgstr "Currently there's only LE type 1 available"
+
+#~ msgid "PreProc-LE-a1-Desc"
+#~ msgstr "Leading Edge horizontal semiaxis"
+
+#~ msgid "PreProc-LE-b1-Desc"
+#~ msgstr "Leading Edge vertical semiaxis"
+
+#~ msgid "PreProc-LE-x1-Desc"
+#~ msgstr "1st curvature start leading edge"
+
+#~ msgid "PreProc-LE-x2-Desc"
+#~ msgstr "2nd curvature start leading edge"
+
+#~ msgid "PreProc-LE-xm-Desc"
+#~ msgstr "Leading Edge half span"
+
+#~ msgid "PreProc-LE-c01-Desc"
+#~ msgstr ""
+#~ "Leading Edge deflection coefficient \n"
+#~ "for 1st curvature"
+
+#~ msgid "PreProc-LE-ex1-Desc"
+#~ msgstr ""
+#~ "Leading Edge deflection variation Degree  \n"
+#~ "for 1st curvature"
+
+#~ msgid "PreProc-LE-c02-Desc"
+#~ msgstr ""
+#~ "Leading Edge deflection coefficient \n"
+#~ "for 2nd curvature"
+
+#~ msgid "PreProc-LE-ex2-Desc"
+#~ msgstr ""
+#~ "Leading Edge deflection variation Degree  \n"
+#~ "for 2nd curvature"
+
+#~ msgid "PreProc-TE-Type-Desc"
+#~ msgstr "Currently there's only TE type 1 available"
+
+#~ msgid "PreProc-TE-a1-Desc"
+#~ msgstr "Trailing Edge horizontal semiaxis"
+
+#~ msgid "PreProc-TE-b1-Desc"
+#~ msgstr "Trailing Edge vertical semiaxis"
+
+#~ msgid "PreProc-TE-x1-Desc"
+#~ msgstr "Curvature start trailing edge"
+
+#~ msgid "PreProc-TE-xm-Desc"
+#~ msgstr "Trailing Edge half span"
+
+#~ msgid "PreProc-TE-c0-Desc"
+#~ msgstr "Trailing edge deflection coefficient"
+
+#~ msgid "PreProc-TE-y0-Desc"
+#~ msgstr "Trailing edge wing chord reduction"
+
+#~ msgid "PreProc-TE-exp-Desc"
+#~ msgstr "Trailing Edge deflection variation Degree"
+
+#~ msgid "PreProc-Vault-a1-Desc"
+#~ msgstr "Semiaxis a (horizontal)"
+
+#~ msgid "PreProc-Vault-b1-Desc"
+#~ msgstr "Semiaxis b (vertical)"
+
+#~ msgid "PreProc-Vault-x1-Desc"
+#~ msgstr "Wing curvature point (horizontal)"
+
+#~ msgid "PreProc-Vault-c1-Desc"
+#~ msgstr "Wing curvature point (vertical)"
+
+#~ msgid "PreProc-Vault-r1-Desc"
+#~ msgstr "Radius of 1st angular section"
+
+#~ msgid "PreProc-Vault-r2-Desc"
+#~ msgstr "Radius of 2nd angular section"
+
+#~ msgid "PreProc-Vault-r3-Desc"
+#~ msgstr "Radius of 3rd angular section"
+
+#~ msgid "PreProc-Vault-r4-Desc"
+#~ msgstr "Radius of 4th angular section"
+
+#~ msgid "PreProc-Vault-ra1-Desc"
+#~ msgstr "Angle of 1st angular section"
+
+#~ msgid "PreProc-Vault-ra2-Desc"
+#~ msgstr "Angle of 2nd angular section"
+
+#~ msgid "PreProc-Vault-ra3-Desc"
+#~ msgstr "Angle of 3rd angular section"
+
+#~ msgid "PreProc-Vault-ra4-Desc"
+#~ msgstr "Angle of 4th angular section"
+
+#~ msgid "Ramification-3L-ThirdLineToSailDesc"
+#~ msgstr ""
+#~ "Dist lower end of 3. level to Sail\n"
+#~ "(Image in user help: l2)"
+
+#~ msgid "Ramification-4L-ThirdLineToSailDesc"
+#~ msgstr ""
+#~ "Dist lower end of 3. level to Sail\n"
+#~ "(Image in user help: l3)"
+
+#~ msgid "Ramification-4L-FourthLineToSailDesc"
+#~ msgstr ""
+#~ "Dist lower end of 4. level to sail\n"
+#~ "(Image in user help: l2)"
+
+#~ msgid "Ramification-3L-ThirdBrakeToSailDesc"
+#~ msgstr ""
+#~ "Dist lower end of 3. level to Sail\n"
+#~ "(Image in user help: l2)"
+
+#~ msgid "Ramification-4L-ThirdBrakeToSailDesc"
+#~ msgstr ""
+#~ "Dist lower end of 3. level to Sail\n"
+#~ "(Image in user help: l3)"
+
+#~ msgid "Ramification-4L-FourthBrakeToSailDesc"
+#~ msgstr ""
+#~ "Dist lower end of 4. level to sail\n"
+#~ "(Image in user help: l2)"
+
+#~ msgid "Proc-InitialRibDesc"
+#~ msgstr "First rib for which the configuration applies"
+
+#~ msgid "Proc-FinalRibDesc"
+#~ msgstr "Last rib for which the configuration applies"
+
+#~ msgid "RibHoles-LightTypeDesc"
+#~ msgstr ""
+#~ "Typ of lightening configuration\n"
+#~ "1: Ellipse/ circle\n"
+#~ "2: Ellipse/ circle with strip\n"
+#~ "3: Triangle"
+
+#~ msgid "RibHoles-DistLEDesc"
+#~ msgstr "Hor distance from LE [% chord]"
+
+#~ msgid "RibHoles-DisChordDesc"
+#~ msgstr ""
+#~ "Vert distance from chord line\n"
+#~ "in [% chord]"
+
+#~ msgid "RibHoles-HorAxisDesc"
+#~ msgstr ""
+#~ "Length of the hor axis of the hole\n"
+#~ "in [% chord]"
+
+#~ msgid "RibHoles-VertAxisDesc"
+#~ msgstr ""
+#~ "Length of the vert axis of the hole\n"
+#~ "in [% chord]"
+
+#~ msgid "RibHoles-RotAngleDesc"
+#~ msgstr "Rotation angle in [deg]"
+
+#~ msgid "RibHoles-Opt1Desc"
+#~ msgstr ""
+#~ "Type 1: always 0\n"
+#~ "Type 2: Width of strip in  [cm]\n"
+#~ "Type 3: Radius of corners in [cm]"
+
+#~ msgid "SetupProc-PreProcPathNameDesc"
+#~ msgstr ""
+#~ "Fully qualified path and name of the\n"
+#~ "pre-processor executable."
+
+#~ msgid "SetupProc-PreProcWingOutline"
+#~ msgstr ""
+#~ "Open and update the Wing outline window\n"
+#~ "automatically after a pre-processor run."
+
+#~ msgid "SetupProc-ProcPathNameDesc"
+#~ msgstr ""
+#~ "Fully qualified path and name of the\n"
+#~ "processor executable."
+
+#~ msgid "SewingAllowances-EdgeSeamDesc"
+#~ msgstr "Edge seam [mm] on the panel side"
+
+#~ msgid "SewingAllowances-LeSeamDesc"
+#~ msgstr "Seem [mm] at leading edge"
+
+#~ msgid "SewingAllowances-TeSeamDesc"
+#~ msgstr "Seem [mm] at trailing edge"
+
+#~ msgid "SkinTension-StrainMiniRibsDesc"
+#~ msgstr ""
+#~ "Compensation of canvas elasticity.\n"
+#~ "Default is 0,0114"
+
+#~ msgid "SkinTension-NumPointsDesc"
+#~ msgstr ""
+#~ "Num correction points\n"
+#~ "Default 1000"
+
+#~ msgid "SkinTension-CoeffDesc"
+#~ msgstr ""
+#~ "Intensity of the correction\n"
+#~ "0.0 None\n"
+#~ "1.0 maximal"
+
+#~ msgid "SolveEquEqu-g"
+#~ msgstr "Gravity of Earth [m/s2] "
+
+#~ msgid "SolveEquEqu-ro"
+#~ msgstr "Air mass Density [kg/m3]"
+
+#~ msgid "SolveEquEqu-mu"
+#~ msgstr "Air dynamic viscosity [muPa] (microPascals)"
+
+#~ msgid "SolveEquEqu-V"
+#~ msgstr "Estimated flow speed [m/s]"
+
+#~ msgid "SolveEquEqu-Alpha"
+#~ msgstr ""
+#~ "Estimated wing angle of attact\n"
+#~ "at trim speed [deg]"
+
+#~ msgid "SolveEquEqu-Cl"
+#~ msgstr "Wing lift coefficient"
+
+#~ msgid "SolveEquEqu-cle"
+#~ msgstr "Lift correction coefficient"
+
+#~ msgid "SolveEquEqu-Cd"
+#~ msgstr "Wing drag coefficient"
+
+#~ msgid "SolveEquEqu-cde"
+#~ msgstr "Drag correction coefficient"
+
+#~ msgid "SolveEquEqu-Cm"
+#~ msgstr "Wing moment coefficient"
+
+#~ msgid "SolveEquEqu-Spilot"
+#~ msgstr "Pilot+harness frontal surface [m2]"
+
+#~ msgid "SolveEquEqu-Cdpilot"
+#~ msgstr "Pilot+harness drag coefficient"
+
+#~ msgid "SolveEquEqu-Mw"
+#~ msgstr "Wing mass [kg]"
+
+#~ msgid "SolveEquEqu-Mp"
+#~ msgstr ""
+#~ "Pilot mass included harness and\n"
+#~ "instruments [kg]"
+
+#~ msgid "SolveEquEqu-Pmc"
+#~ msgstr ""
+#~ "Pilot mass center below \n"
+#~ "main Karabiners [m]"
+
+#~ msgid "SolveEquEqu-Mql"
+#~ msgstr "One quick link mass (riser-lines) [g]"
+
+#~ msgid "SolveEquEqu-Ycp"
+#~ msgstr "Y-coordinate center of pressure [m]"
+
+#~ msgid "SolveEquEqu-Zcp"
+#~ msgstr "Z-coordinate center of pressure"
+
+#~ msgid "SpecWingTyp-AngleLEDesc"
+#~ msgstr ""
+#~ "Angle in [deg] of the leading edge \n"
+#~ "in the last cell"
+
+#~ msgid "SpecWingTyp-AngleTEDesc"
+#~ msgstr ""
+#~ "Angle in [deg] of the trailing edge \n"
+#~ "in the last cell"
+
+#~ msgid "SpecialParameters-Code"
+#~ msgstr "Parameter code"
+
+#~ msgid "SpecialParameters-Value"
+#~ msgstr "Parameter value"
+
+#~ msgid "ThreeDDxf-LineNameDesc"
+#~ msgstr ""
+#~ "Name of the layer\n"
+#~ "The valid descriptors you find in\n"
+#~ "the online help"
+
+#~ msgid "ThreeDDxf-ColorCodeDesc"
+#~ msgstr ""
+#~ "1= red, 2=yellow, 3=green, 4=cyan, \n"
+#~ "5=blue, 6=magenta, 7=white, 8=dark grey,\n"
+#~ "9= grey,... up to 255"
+
+#~ msgid "ThreeDDxf-ColorNameDesc"
+#~ msgstr "The Name of the Color as text"
+
+#~ msgid "ThreeDDxf-UnifilarDesc"
+#~ msgstr ""
+#~ "0= ovalized visualisation of the surfaces\n"
+#~ "1= unifilar visualisation"
+
+#, fuzzy
+#~| msgid "Open Proc file"
+#~ msgid "Proc file"
+#~ msgstr "Opens a datafile from local storage"
+
+#, fuzzy
+#~| msgid "Open Proc file"
+#~ msgid "Open 3D dxf file"
+#~ msgstr "Opens a datafile from local storage"
+
+#~ msgid "3DShPrint-NameDesc"
+#~ msgstr ""
+#~ "Name of the setting\n"
+#~ "The valid names you find in\n"
+#~ "the online help"
+
+#~ msgid "3DShPrint-DrawDesc"
+#~ msgstr ""
+#~ "Controls if it will be drawn or not\n"
+#~ "0 = don't draw\n"
+#~ "1 = draw"
+
+#~ msgid "3DShPrint-FirstPanelDesc"
+#~ msgstr "First panel for the setting"
+
+#~ msgid "3DShPrint-LastPanelDesc"
+#~ msgstr "Last panel for the setting"
+
+#~ msgid "3DShPrint-SymmetricDesc"
+#~ msgstr ""
+#~ "Controls if it shall be drawn symetrical\n"
+#~ "0 = draw with symmetry\n"
+#~ "1 = only one side"
+
+#~ msgid "3DSh-FirstRibDesc"
+#~ msgstr ""
+#~ "Number of the initial rib for\n"
+#~ "which this configuration applies"
+
+#~ msgid "3DSh-LastRibDesc"
+#~ msgstr ""
+#~ "Number of the last rib for\n"
+#~ "which this configuration applies"
+
+#~ msgid "3DSh-IniPointDesc"
+#~ msgstr ""
+#~ "Starting point of the \n"
+#~ "3D shaping panel"
+
+#~ msgid "3DSh-CutPointDesc"
+#~ msgstr ""
+#~ "Point (position) at which the  cut for the \n"
+#~ "3D shaping will be applied"
+
+#~ msgid "3DSh-DepthDesc"
+#~ msgstr ""
+#~ "Depth (intensity) of the shaping\n"
+#~ "Coef -1.0 ….+1.0\n"
+#~ "0.0 no effect"
+
+#~ msgid "Number of lower cuts"
+#~ msgstr "Number of cuts in the lower sail"
+
+#~ msgid "TwoDDxf-LineNameDesc"
+#~ msgstr ""
+#~ "Name of the layer\n"
+#~ "The valid descriptors you find in\n"
+#~ "the online help"
+
+#~ msgid "TwoDDxf-ColorCodeDesc"
+#~ msgstr ""
+#~ "1= red, 2=yellow, 3=green, 4=cyan, \n"
+#~ "5=blue, 6=magenta, 7=white, 8=dark grey,\n"
+#~ "9= grey,... up to 255"
+
+#~ msgid "TwoDDxf-ColorNameDesc"
+#~ msgstr "The Name of the Color as text"
+
+#, fuzzy
+#~| msgid "Open Proc file"
+#~ msgid "Open Pre-proc dxf file"
+#~ msgstr "Opens a datafile from local storage"
+
+#~ msgid "proc_terminating_msg"
+#~ msgstr ""
+#~ "Processing done.\n"
+#~ "The generated files are saved in the same directory as the\n"
+#~ "according processor is located."
+
+#~ msgid "GlobalAoA-CenterOfPressureDesc"
+#~ msgstr ""
+#~ "Position of the wing center of \n"
+#~ "pressure estimated"
+
+#~ msgid "AddRibPts-YCorodDesc"
+#~ msgstr "Vert positon in [% chord]"
+
+#, fuzzy
+#~| msgid "PreProc-WingNameDesc"
+#~ msgid "Num Cells"
+#~ msgstr "The name of the wing"
+
+#~ msgid "PreProc-Vault-a2-Desc"
+#~ msgstr "Angle of 2nd angular section"
+
+#~ msgid "PreProc-Vault-a3-Desc"
+#~ msgstr "Angle of 3rd angular section"
+
+#~ msgid "PreProc-Vault-a4-Desc"
+#~ msgstr "Angle of 4thd angular section"
+
+#~ msgid "PreProc-te_ex1_desc"
+#~ msgstr "-"
+
+#~ msgid "PreProc-le_ex2_desc"
+#~ msgstr "-"
+
+#~ msgid "PreProc-te_type_desc"
+#~ msgstr "Currently there's only TE type 1 available"
+
+#~ msgid "PreProc-te_a1_desc"
+#~ msgstr "Trailing edge ellipse"
+
+#~ msgid "PreProc-te_b1_desc"
+#~ msgstr "Wing depth trailing edge section"
+
+#~ msgid "PreProc-te_x1_desc"
+#~ msgstr "Curvature start trailing edge"
+
+#~ msgid "PreProc-te_xm_desc"
+#~ msgstr "Trailing edge half span"
+
+#~ msgid "PreProc-te_c0_desc"
+#~ msgstr "Trailing edge deflection"
+
+#~ msgid "PreProc-cd_type_desc"
+#~ msgstr ""
+#~ "3: cell width proportional to chord\n"
+#~ "4: we use explicit width of each cell"
+
+#~ msgid "PreProc-cd_coeff_desc"
+#~ msgstr "0.0 (proportional)... 1.0 (uniform)"
+
+#~ msgid "PreProc-cd_num_desc"
+#~ msgstr "Total number of cells"
+
+#~ msgid "calculate_preProx_des"
+#~ msgstr "Starts the PreProcessor"
